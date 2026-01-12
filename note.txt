@@ -1,0 +1,3 @@
+Le mode w+ permet d’ouvrir un fichier en écriture et en lecture.
+Si le fichier n’existe pas, Python le crée automatiquement.
+S’il existe déjà, son contenu est entièrement supprimé avant d’écrire.
